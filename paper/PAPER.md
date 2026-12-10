@@ -1,5 +1,7 @@
 > **Safe, governed AI data engineering on Spark** · a working paper in four parts
 >
+> **Author:** Lisa N. Cao (Databricks)
+>
 > **The question.** Agents already write production data pipelines. The failure that actually hurts isn't a crash. It's a job that runs green and quietly ships wrong data. So: can you get the productivity without trusting the agent?
 >
 > **The answer, short.** **(1)** A controlled 528-run study: the same agent wrote pipelines two ways. Declarative (SDP), it had a structural dry-run that caught **79** defects before data moved, vs **0** for bare imperative — and because broken pipelines get rejected before executors start, imperative burned ~**34×** the cluster compute (~**1000×** on failed runs). **(2)** A dev loop built around what the agent can and can't touch: propose, gate, reconcile. The agent only ever emits an inert plan. It never holds a session, credentials, or data. **(3)** The platform that makes this real for many tenants: Spark Connect, Kubernetes, and a governed catalog, with all five per-tenant isolation layers live on EKS. Tenant A can't reach tenant B. **(4)** Omnigent, the fleet layer: one custodian holds every credential so no agent ever sees one. Demonstrated: one brief, one autonomous agent, three isolated tenants, governed medallion pipelines on the live platform. The quantitative fleet study is a separate paper.
@@ -580,3 +582,24 @@ P5 detail, since it's the load: storage scoping (Lakekeeper vends, replay cross-
 | Substrate (IaC) | reproducible cluster | terraform-applied + CI/OIDC-gated, live (2026-07-09) | terraform stack, k8s manifests, HMS, image | keep capturing run evidence per deploy |
 
 **Read R top-to-bottom to build:** P0→P4 is mostly salvage + wiring; P5/P6 is genuine new construction (a governed catalog + multi-server Connect).
+
+
+---
+
+## How to cite
+
+Cao, L. N. (2026). *Safe, Governed AI Data Engineering on Spark* (Working paper, version paper-v1). https://github.com/open-lakehouse/safe-spark-agents-paper
+
+```bibtex
+@techreport{cao2026safespark,
+  author      = {Cao, Lisa N.},
+  title       = {Safe, Governed AI Data Engineering on Spark},
+  institution = {Open Lakehouse},
+  type        = {Working paper},
+  number      = {paper-v1},
+  year        = {2026},
+  url         = {https://github.com/open-lakehouse/safe-spark-agents-paper}
+}
+```
+
+Related: [Built for agents: the case for Spark Declarative Pipelines](https://www.databricks.com/blog/built-agents-case-spark-declarative-pipelines) (Databricks blog).

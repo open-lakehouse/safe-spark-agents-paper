@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use or discuss this work, please cite it as below."
+title: "Safe, Governed AI Data Engineering on Spark"
+type: software
+authors:
+  - family-names: Cao
+    given-names: Lisa N.
+    affiliation: Databricks
+version: paper-v1
+date-released: 2026-09-01
+repository-code: "https://github.com/open-lakehouse/safe-spark-agents-paper"
+url: "https://open-lakehouse.github.io/safe-spark-agents-paper/"
+abstract: >-
+  A controlled study of 528 agent-authored Spark pipelines (22 tasks x 12 seeds x 2 arms)
+  comparing bare imperative PySpark with Spark Declarative Pipelines, plus the control
+  boundary and open, multi-tenant platform the results motivate.
+keywords:
+  - Apache Spark
+  - Spark Declarative Pipelines
+  - AI agents
+  - agentic data engineering
+  - data pipelines
+preferred-citation:
+  type: report
+  title: "Safe, Governed AI Data Engineering on Spark"
+  authors:
+    - family-names: Cao
+      given-names: Lisa N.
+      affiliation: Databricks
+  year: 2026
+  url: "https://github.com/open-lakehouse/safe-spark-agents-paper"
+  notes: "Working paper, version paper-v1"

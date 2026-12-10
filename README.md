@@ -1,5 +1,7 @@
 # Safe, Governed AI Data Engineering on Spark
 
+**Lisa N. Cao** (Databricks)
+
 A working paper  (and its full apparatus) on whether the **authoring paradigm** an AI agent is given
 changes how *safely* it writes Spark data pipelines, and the control-boundary and open-platform
 architecture that result motivates. Everything here is self-contained: paper, code, and reproduction.
@@ -57,3 +59,9 @@ Working paper. **Section 1** (the study) is complete and powered; **Section 2** 
 demonstrated to layer L3; **Sections 3–4** (the open platform and fleet orchestration) are a locked
 scaffold and a thesis stub, with honest gaps marked throughout. Every number cites a committed result
 file, and the full raw run is archived for exact replay.
+
+## How to cite
+
+Cao, L. N. (2026). *Safe, Governed AI Data Engineering on Spark* (Working paper, version paper-v1). https://github.com/open-lakehouse/safe-spark-agents-paper
+
+GitHub's **Cite this repository** button (from [`CITATION.cff`](CITATION.cff)) gives APA and BibTeX. Related: [Built for agents: the case for Spark Declarative Pipelines](https://www.databricks.com/blog/built-agents-case-spark-declarative-pipelines) on the Databricks blog.
